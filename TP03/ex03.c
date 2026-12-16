@@ -1,3 +1,4 @@
+
 #include <unistd.h>
 
 static void	ft_put_number(int n)
@@ -24,7 +25,8 @@ void	ft_triangle_v2(int number)
 			ft_put_number(i);
 			i = i + 1;
 		}
-		write(1, "\n", 1);
+		if (x < number)
+			write(1, "\n", 1);
 		x = x + 1;
 	}
 }
